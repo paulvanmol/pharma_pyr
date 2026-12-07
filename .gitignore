@@ -1,0 +1,8 @@
+*.log
+*.lst
+.sasstudio
+.DS_Store
+*.parquet
+*.sas7bdat
+*.sas7bcat
+*.xpt
