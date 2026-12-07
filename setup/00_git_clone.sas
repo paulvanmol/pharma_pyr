@@ -3,7 +3,7 @@
   If the target directory already exists it is left unchanged,
   so the program is safe to rerun.
 --------------------------------------------------------------*/
-%let repoUrl  = https://github.com/paulvanmol/opensource-integration/;
+%let repoUrl  = https://github.com/paulvanmol/pharma_pyr/;
 %let repoPath = %sysget(HOME)/opensource-integration;
 
 %if %sysfunc(fileexist(&repoPath)) %then %do;
