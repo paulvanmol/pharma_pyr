@@ -1,0 +1,14 @@
+<!-- extlang.xml for a TRAINING LAB ONLY (permissive).
+     Place it at the path returned by:  printenv SAS_EXTLANG_SETTINGS  in the CAS pod.
+     Production: allowAllUsers="BLOCK" + GROUP entries; BLOCK userSetInterpreter / userSetEnv.
+     Verify attributes against SAS Help Center "External Languages Access Control Configuration". -->
+<EXTLANG version="1.0" mode="ALLOW" allowAllUsers="ALLOW">
+  <DEFAULT scratchDisk="/tmp"
+           diskAllowlist="/opt/sas/viya/home/sas-pyconfig"
+           userSetScratchDisk="ALLOW" userSetEnv="ALLOW" userSetInterpreter="ALLOW">
+    <LANGUAGE name="PYTHON3" userInlineCode="ALLOW"
+              interpreter="/opt/sas/viya/home/sas-pyconfig/default_py/bin/python3"/>
+    <LANGUAGE name="R" userInlineCode="ALLOW"
+              interpreter="/opt/sas/viya/home/sas-pyconfig/default_r/bin/Rscript"/>
+  </DEFAULT>
+</EXTLANG>

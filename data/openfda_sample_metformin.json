@@ -1,0 +1,1399 @@
+{
+ "meta": {
+  "disclaimer": "SYNTHETIC training sample that mimics the openFDA drug/event.json structure. Not real adverse event data."
+ },
+ "results": [
+  {
+   "safetyreportid": "SYN100000",
+   "receivedate": "20251014",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Decreased appetite",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100001",
+   "receivedate": "20250914",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "5"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100002",
+   "receivedate": "20250609",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100003",
+   "receivedate": "20250212",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100004",
+   "receivedate": "20251120",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "6"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Dizziness",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100005",
+   "receivedate": "20250228",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Acute kidney injury",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100006",
+   "receivedate": "20250312",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "6"
+     },
+     {
+      "reactionmeddrapt": "Fatigue",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100007",
+   "receivedate": "20251208",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Weight decreased",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Drug ineffective",
+      "reactionoutcome": "6"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100008",
+   "receivedate": "20250108",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Vomiting",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Acute kidney injury",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100009",
+   "receivedate": "20251023",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Dizziness",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100010",
+   "receivedate": "20250805",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Vomiting",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Dizziness",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100011",
+   "receivedate": "20251013",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Decreased appetite",
+      "reactionoutcome": "5"
+     },
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100012",
+   "receivedate": "20250205",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Decreased appetite",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100013",
+   "receivedate": "20251015",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Vomiting",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100014",
+   "receivedate": "20250604",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Vitamin B12 deficiency",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Decreased appetite",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Acute kidney injury",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100015",
+   "receivedate": "20250527",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Dizziness",
+      "reactionoutcome": "5"
+     },
+     {
+      "reactionmeddrapt": "Vitamin B12 deficiency",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100016",
+   "receivedate": "20250801",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Drug ineffective",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100017",
+   "receivedate": "20251003",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100018",
+   "receivedate": "20250906",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Acute kidney injury",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "5"
+     },
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100019",
+   "receivedate": "20250915",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Headache",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100020",
+   "receivedate": "20251221",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Drug ineffective",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100021",
+   "receivedate": "20250522",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100022",
+   "receivedate": "20251019",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Decreased appetite",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100023",
+   "receivedate": "20250712",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100024",
+   "receivedate": "20251104",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100025",
+   "receivedate": "20250407",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Acute kidney injury",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "2"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100026",
+   "receivedate": "20250215",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "6"
+     },
+     {
+      "reactionmeddrapt": "Vitamin B12 deficiency",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100027",
+   "receivedate": "20250406",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Dehydration",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100028",
+   "receivedate": "20250106",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Vitamin B12 deficiency",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100029",
+   "receivedate": "20250514",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Dizziness",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Acute kidney injury",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100030",
+   "receivedate": "20251024",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Dehydration",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100031",
+   "receivedate": "20250928",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Drug ineffective",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100032",
+   "receivedate": "20250220",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Fatigue",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100033",
+   "receivedate": "20251008",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Weight decreased",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100034",
+   "receivedate": "20251211",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Drug ineffective",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Weight decreased",
+      "reactionoutcome": "6"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100035",
+   "receivedate": "20250201",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Weight decreased",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100036",
+   "receivedate": "20250312",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100037",
+   "receivedate": "20251210",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "6"
+     },
+     {
+      "reactionmeddrapt": "Fatigue",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100038",
+   "receivedate": "20250224",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100039",
+   "receivedate": "20250517",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Vomiting",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100040",
+   "receivedate": "20250625",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Fatigue",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100041",
+   "receivedate": "20250104",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "5"
+     },
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100042",
+   "receivedate": "20250302",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Drug ineffective",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100043",
+   "receivedate": "20251104",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100044",
+   "receivedate": "20250314",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "6"
+     },
+     {
+      "reactionmeddrapt": "Weight decreased",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Vitamin B12 deficiency",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Headache",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100045",
+   "receivedate": "20250128",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Fatigue",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Acute kidney injury",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100046",
+   "receivedate": "20251107",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100047",
+   "receivedate": "20250512",
+   "serious": "2",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Dehydration",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100048",
+   "receivedate": "20250506",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Vitamin B12 deficiency",
+      "reactionoutcome": "1"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100049",
+   "receivedate": "20251017",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "5"
+     },
+     {
+      "reactionmeddrapt": "Decreased appetite",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "3"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100050",
+   "receivedate": "20250117",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Decreased appetite",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100051",
+   "receivedate": "20250620",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Weight decreased",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100052",
+   "receivedate": "20250613",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Lactic acidosis",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100053",
+   "receivedate": "20250513",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Weight decreased",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Dizziness",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Drug ineffective",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100054",
+   "receivedate": "20250826",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "3"
+     },
+     {
+      "reactionmeddrapt": "Abdominal pain",
+      "reactionoutcome": "5"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100055",
+   "receivedate": "20250508",
+   "serious": "1",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Drug ineffective",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "1"
+     },
+     {
+      "reactionmeddrapt": "Dehydration",
+      "reactionoutcome": "2"
+     },
+     {
+      "reactionmeddrapt": "Nausea",
+      "reactionoutcome": "4"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100056",
+   "receivedate": "20251119",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Fatigue",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Diarrhoea",
+      "reactionoutcome": "4"
+     },
+     {
+      "reactionmeddrapt": "Vomiting",
+      "reactionoutcome": "2"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100057",
+   "receivedate": "20250125",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Hypoglycaemia",
+      "reactionoutcome": "2"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100058",
+   "receivedate": "20251217",
+   "serious": "2",
+   "patient": {
+    "patientsex": "1",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Acute kidney injury",
+      "reactionoutcome": "5"
+     }
+    ]
+   }
+  },
+  {
+   "safetyreportid": "SYN100059",
+   "receivedate": "20250215",
+   "serious": "1",
+   "patient": {
+    "patientsex": "2",
+    "drug": [
+     {
+      "medicinalproduct": "METFORMIN"
+     }
+    ],
+    "reaction": [
+     {
+      "reactionmeddrapt": "Dizziness",
+      "reactionoutcome": "6"
+     }
+    ]
+   }
+  }
+ ]
+}
