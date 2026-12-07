@@ -6,6 +6,8 @@
 ====================================================================*/
 %let nrows = 1000000;                         /* 5000000 for a stronger effect */
 %let pqdir = %sysfunc(pathname(work))/pq;
+%let pqdir = &wsroot/bigdata/pq;
+
 options dlcreatedir;
 libname pq parquet "&pqdir";
 options nodlcreatedir;
