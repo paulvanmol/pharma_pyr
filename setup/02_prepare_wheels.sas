@@ -7,7 +7,7 @@
   On an air-gapped server: run the same pip download on a connected
   machine with the same Python version and copy the folder across.
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
 %let wheel_pkgs = tabulate pyreadstat;
 
 proc python;

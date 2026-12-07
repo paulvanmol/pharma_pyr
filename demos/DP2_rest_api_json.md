@@ -39,7 +39,7 @@ Call the public ClinicalTrials.gov v2 API with parameters from SAS, walk the nes
   Sponsor and search term come from setup/00_config.sas - change them
   live (e.g. blank -> Servier) to show that parameters come from SAS.
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
 
 proc python;
 submit;

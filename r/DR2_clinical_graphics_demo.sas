@@ -2,8 +2,8 @@
   DEMO DR2 - Clinical graphics with ggplot2 and Kaplan-Meier  (10-15 min)
   From opensource-integration Sections 3b and 4; compared with PROC LIFETEST.
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
-%if not %sysfunc(exist(work.adsl)) %then %include "&wsroot/setup/01_create_adam.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
+%if not %sysfunc(exist(work.adsl)) %then %do; %include "&wsroot/setup/01_create_adam.sas"; %end;
 
 /* ---- 1. ggplot2 demographic panel - three plots in one step ----- */
 proc r;

@@ -2,7 +2,9 @@
   00_env_check.sas - run at the start of each half-day
   Python and R runtimes, required packages and workshop files.
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
+%if not %symexist(wsroot) %then %do; 
+%include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; 
+%end;
 
 proc python;
 submit;
@@ -28,7 +30,7 @@ endsubmit;
 run;
 
 %macro chk(f);
-  %if %sysfunc(fileexist(&wsroot/&f)) %then %put NOTE: found &f;
+  %if %sysfunc(fileexist(&wsroot/&f)) %then %do; %put NOTE: found &f; %end;
   %else %put WARNING: missing &wsroot/&f;
 %mend;
 %chk(setup/01_create_adam.sas)

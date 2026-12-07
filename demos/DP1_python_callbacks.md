@@ -41,8 +41,8 @@ Show how Python runs inside a SAS program and how data and values move between S
   From opensource-integration Sections 0a + 2a, plus column-name case.
   Run block by block (F3 on a selection) and discuss after each block.
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
-%if not %sysfunc(exist(work.adsl)) %then %include "&wsroot/setup/01_create_adam.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
+%if not %sysfunc(exist(work.adsl)) %then %do; %include "&wsroot/setup/01_create_adam.sas"; %end;
 
 /* ---- 1. Environment check ------------------------------------- */
 proc python restart;

@@ -56,7 +56,7 @@ Add `PrimaryOutcomes` to the `fields` parameter.
   PRACTICE P2 - REST APIs and JSON                           (15 min)
   Instructions and solutions: practices/P2_rest_api.md
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
 
 /* P2.1 (starter) - change search_term (e.g. obesity, oncology) and rerun DEMO DP2 */
 %let search_term = obesity;

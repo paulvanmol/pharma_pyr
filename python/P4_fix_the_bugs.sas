@@ -3,8 +3,8 @@
   Each step contains ONE typical mistake. Run, read the log, fix.
   Answers: practices/P4_fix_the_bugs.md and docs/PITFALLS.md
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
-%if not %sysfunc(exist(work.adsl)) %then %include "&wsroot/setup/01_create_adam.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
+%if not %sysfunc(exist(work.adsl)) %then %do; %include "&wsroot/setup/01_create_adam.sas"; %end;
 
 /* Bug 1 */
 proc python;

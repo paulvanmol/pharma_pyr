@@ -2,7 +2,7 @@
   CAPSTONE A (take-home) - parameter in, REST call, pandas transform,
   matplotlib chart, enriched table back to SAS
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
 filename helpers "&wsroot/python/helpers.py";
 %let topn=10;
 

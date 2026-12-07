@@ -33,7 +33,7 @@ Show which interpreters and settings a session uses, as a bridge to the administ
   DEMO DA1 - What an administrator (and a user) can check     (5 min)
 ====================================================================*/
 %macro showenv(v);
-  %if %sysfunc(sysexist(&v)) %then %put NOTE: &v = %sysget(&v);
+  %if %sysfunc(sysexist(&v)) %then %do; %put NOTE: &v = %sysget(&v); %end;
   %else %put NOTE: &v is not set in this session;
 %mend showenv;
 %showenv(PROC_PYPATH)

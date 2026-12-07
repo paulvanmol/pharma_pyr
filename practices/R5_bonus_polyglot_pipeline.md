@@ -34,7 +34,7 @@ symput("median_enrol", as.character(median(df$ENROLLMENT, na.rm = TRUE)))
   Python: % large trials -> &PCT_LARGE
   R     : bar chart large vs small with rplot()
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
 
 proc python;
 submit;

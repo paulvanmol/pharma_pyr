@@ -2,8 +2,8 @@
   PRACTICE R1 - PROC R callbacks                              (15 min)
   Instructions and solutions: practices/R1_callbacks.md
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
-%if not %sysfunc(exist(work.adsl)) %then %include "&wsroot/setup/01_create_adam.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
+%if not %sysfunc(exist(work.adsl)) %then %do; %include "&wsroot/setup/01_create_adam.sas"; %end;
 %let trt_filter = DrugA;
 
 /* R1.1 (starter) - is survminer / mmrm installed? write the answer to the log */

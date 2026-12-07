@@ -5,14 +5,14 @@
   Needs: PROC_PYPATH may be changed in the compute context, and access
   to PyPI or an internal mirror. Dry-run in the lab first.
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
 %let env_name = projectx;
 %let req      = &venv_root/&env_name-requirements.txt;
 
 /* 0. Save the current (default) interpreter setting */
 %macro save_pypath;
   %global orig_pypath;
-  %if %sysfunc(sysexist(PROC_PYPATH)) %then %let orig_pypath=%sysget(PROC_PYPATH);
+  %if %sysfunc(sysexist(PROC_PYPATH)) %then %do; %let orig_pypath=%sysget(PROC_PYPATH); %end;
   %else %let orig_pypath=;
   %put NOTE: Original PROC_PYPATH=&orig_pypath;
 %mend save_pypath;

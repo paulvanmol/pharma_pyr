@@ -63,8 +63,8 @@ for d in sorted(distributions(), key=lambda d: d.name.lower()):
   PRACTICE P1 - PROC PYTHON callbacks                        (15 min)
   Instructions and solutions: practices/P1_callbacks.md
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
-%if not %sysfunc(exist(work.adsl)) %then %include "&wsroot/setup/01_create_adam.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
+%if not %sysfunc(exist(work.adsl)) %then %do; %include "&wsroot/setup/01_create_adam.sas"; %end;
 
 /* P1.1 (starter) - switch the arm and rerun block 2 of DEMO DP1 */
 %let trt_filter = Placebo;

@@ -2,8 +2,8 @@
   DEMO DP3 - Python graphics and external Python scripts      (10-15 min)
   From opensource-integration Sections 3a (matplotlib) and 6 (INFILE=).
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
-%if not %sysfunc(exist(work.adsl)) %then %include "&wsroot/setup/01_create_adam.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
+%if not %sysfunc(exist(work.adsl)) %then %do; %include "&wsroot/setup/01_create_adam.sas"; %end;
 
 /* ---- 1. matplotlib in the SAS Results -------------------------- */
 proc python;

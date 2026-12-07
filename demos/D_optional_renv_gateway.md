@@ -17,7 +17,7 @@
   (options set=R_PPM_URL="https://<mirror>/cran/latest";).
   Run step 1 the day before class - arrow builds slowly from source.
 ====================================================================*/
-%if not %symexist(wsroot) %then %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas";
+%if not %symexist(wsroot) %then %do; %include "%sysget(HOME)/pharma_pyr/setup/00_config.sas"; %end;
 %let r_scripts  = &wsroot/r/scripts/r_env.R;
 %let r_env_path = %sysget(HOME)/r_workspace/PROJECT;
 %let r_packages = haven arrow dplyr ggplot2;
